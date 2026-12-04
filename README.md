@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |K AVINASH | **Reg. No.:** | |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
